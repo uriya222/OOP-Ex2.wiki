@@ -7,6 +7,7 @@ the GUI is built on Jpanel and Jframe which are built in tools in java.
 * myJpanel is in charge of choosing the screen to display (main or graph) painting them and if needed start the game
 
 ## example of running game:
+![](https://github.com/uriya222/OOP-Ex2/raw/master/gameAssets/GUI-start-Explained.png)
 ![](https://github.com/uriya222/OOP-Ex2/raw/master/gameAssets/GUI-Explained.png)
 
 ## debug tools
