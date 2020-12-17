@@ -2,7 +2,7 @@
 
 we are two humble persons that don't ask much.. only some money so we can buy us some coffee for more coding..  
 for more detail please 
-[pay us a little :)](https://cutt.ly/HhLGYGS)  
+[pay us a little :)](https://www.youtube.com/watch?v=DLzxrzFCyOs)  
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░▄▄███░░░░░  
 ░░▄▄░░░░░░░░░░░░░░░░░░░░░░░░░███████░░░░  
 ░░███▄░░░░░░░░░░░░░░░░░░░░░▄█████▀░█░░░░  
