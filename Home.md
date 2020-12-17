@@ -1,5 +1,5 @@
 # Welcome to the Directed Weighted Graph and game wiki!
-![](https://sgpl.ca/~/media/yrl/sprucegrove/children-department-photos/pokemon/pokemon-feat-image.ashx?la=en&hash=6CACD0CABC098D84BC4395492E72F0B9431C49FB)
+![](https://github.com/uriya222/OOP-Ex2/raw/master/gameAssets/pokemon-feat-image.jpg)
 ## introduction
 this is a university project about directed weighted graph and a independence game.  
 In the game there is a random graph and on the edges of the graph there is "pokemons",  
