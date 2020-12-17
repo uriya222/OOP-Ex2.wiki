@@ -1,12 +1,25 @@
 # Welcome to the Directed Weighted Graph and game wiki!
 
 ## introduction
-this is a university project about directed weighted graph and a game.  
+this is a university project about directed weighted graph and a independence game.  
 In the game there is a random graph and on the edges of the graph there is "pokemons",  
  if your agent go through the pokemon you get points.
 There are two factors that compute the score, the first is how many points collected during the run, 
  the second is how many times you update the server to move your agent.  
 
+## installation
+download and put in your favorite IDE :)
+run EX2.jar file or run EX2.main in /src/gameClient/
+
+## why we chose what we chose
+We chose to build the graph from hashmap because almost all the objects have a key field.  
+We chose dijkstras algorithm because it's fast.
+
+## project tree  
+![project tree](/gameAssets/project_tree.jpg)
+
+
+### our score board
 | level | moves | grade | agents |
 | - | - | - | - |
 |  0  | 69 | 100 | 1 |
