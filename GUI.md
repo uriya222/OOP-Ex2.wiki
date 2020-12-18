@@ -21,3 +21,7 @@ if you click on the screen it will show more debugging tools, such as:
 
 ## example of debug:
 ![](https://github.com/uriya222/OOP-Ex2/raw/master/gameAssets/debug-exmple.png)
+
+## how to use
+use `new GUI()` to let the GUI handle everything  
+use `new GUI(MainManager main)` or `GUI(MainManager main, int refreshRateInMillis )` to pass working game to the GUI
