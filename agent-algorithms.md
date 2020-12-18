@@ -28,3 +28,9 @@ a private method that fits the rest of the scenarios(but could be used at all le
    5. go back to stage 1
 
 `note: both algoritmns match pokemon to agent wisely (each agent get a different pokemon)`
+
+##how to use
+use `area_algo(MainManager main)` to start the area algo  
+use `diacstra_algo(MainManager main)` to start the dijkstra algo  
+use `random_algo(MainManager main)` to start the random algo  
+all of the pass a pointer to MainManager 
